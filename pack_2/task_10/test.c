@@ -4,21 +4,21 @@
 
 #include "permutation.h"
 
-static void test_suffix_reversal(void)
+static void test_suffix_reversal()
 {
     char letters[] = "qzw";
     next_permutation(letters, 3);
     assert(strcmp(letters, "wqz") == 0);
 }
 
-static void test_last_two_letters(void)
+static void test_last_two_letters()
 {
     char letters[] = "abcde";
     next_permutation(letters, 5);
     assert(strcmp(letters, "abced") == 0);
 }
 
-int main(void)
+int main()
 {
     test_suffix_reversal();
     test_last_two_letters();

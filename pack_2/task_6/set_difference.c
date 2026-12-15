@@ -22,8 +22,9 @@ int set_difference(int a[], int n, int b[], int k)
             i++;
         while (j < k && b[j] < value)
             j++;
-        if (j == k || b[j] != value)
+        if (j == k || b[j] != value) {
             a[count++] = value;
+        }
     }
     return count;
 }

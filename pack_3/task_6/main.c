@@ -3,11 +3,12 @@
 
 #include "read_time.h"
 
-int main(void)
+int main()
 {
     char line[18];
-    if (fgets(line, sizeof(line), stdin) == NULL)
+    if (fgets(line, sizeof(line), stdin) == NULL) {
         return ferror(stdin) != 0;
+    }
 
     line[strcspn(line, "\r\n")] = '\0';
 

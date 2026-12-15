@@ -9,12 +9,15 @@ void calcStats(const Label *arr, int cnt, NameStats *oNames, AgeStats *oAges)
     oAges->cntAdults = 0;
     oAges->cntKids = 0;
     for (int i = 0; i < cnt; i++) {
-        if (arr[i].age >= 18)
+        if (arr[i].age >= 18) {
             oAges->cntAdults++;
-        else if (arr[i].age < 14)
+        }
+        else if (arr[i].age < 14) {
             oAges->cntKids++;
+        }
 
-        if (strlen(arr[i].name) > 10)
+        if (strlen(arr[i].name) > 10) {
             oNames->cntLong++;
+        }
     }
 }

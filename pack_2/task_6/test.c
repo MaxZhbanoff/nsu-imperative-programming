@@ -3,7 +3,7 @@
 
 #include "set_difference.h"
 
-static void test_unique_ordered_result(void)
+static void test_unique_ordered_result()
 {
     int a[] = {8, 2, 3, 3, 8, 1};
     int b[] = {3, 1, 9};
@@ -11,14 +11,14 @@ static void test_unique_ordered_result(void)
     assert(count == 2 && a[0] == 2 && a[1] == 8);
 }
 
-static void test_empty_result(void)
+static void test_empty_result()
 {
     int a[] = {2, 2};
     int b[] = {2};
     assert(set_difference(a, 2, b, 1) == 0);
 }
 
-int main(void)
+int main()
 {
     test_unique_ordered_result();
     test_empty_result();

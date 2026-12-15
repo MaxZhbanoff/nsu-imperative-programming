@@ -3,7 +3,7 @@
 
 #include "division.h"
 
-static void test_rounding(void)
+static void test_rounding()
 {
     Division positive = divide(7, 3);
     assert(positive.down == 2 && positive.up == 3);
@@ -14,14 +14,14 @@ static void test_rounding(void)
     assert(negative.quotient == -33 && negative.remainder == 2);
 }
 
-static void test_exact_division(void)
+static void test_exact_division()
 {
     Division exact = divide(-10, 5);
     assert(exact.down == -2 && exact.up == -2);
     assert(exact.quotient == -2 && exact.remainder == 0);
 }
 
-int main(void)
+int main()
 {
     test_rounding();
     test_exact_division();

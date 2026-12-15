@@ -3,15 +3,17 @@
 
 #include "stats.h"
 
-int main(void)
+int main()
 {
     int n;
-    if (scanf("%d", &n) != 1 || n < 0)
+    if (scanf("%d", &n) != 1 || n < 0) {
         return 1;
+    }
 
     Label *people = calloc(n, sizeof(*people));
-    if (people == NULL && n != 0)
+    if (people == NULL && n != 0) {
         return 1;
+    }
 
     for (int i = 0; i < n; i++) {
         if (scanf("%15s %d let", people[i].name, &people[i].age) != 2) {

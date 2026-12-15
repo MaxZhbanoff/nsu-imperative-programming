@@ -1,7 +1,9 @@
-#ifndef PRIMES_H
-#define PRIMES_H
+#pragma once
 
-/* composite contains limit + 1 zero-initialized entries. */
+/**
+ * Marks all composite numbers up to the given limit in the provided array.
+ * The array `composite` should have a size of at least `limit + 1
+ *
+ * composite contains limit + 1 zero-initialized entries.
+ */
 void mark_composites(int limit, unsigned char composite[]);
-
-#endif

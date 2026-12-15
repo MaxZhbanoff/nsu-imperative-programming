@@ -34,7 +34,8 @@ void calcStats( const Label * arr , int cnt , NameStats * oNames , AgeStats * oA
 ## Формат вывода
 Нужно вывести статистики $NameStats$ и $AgeStats$ в формате, приведённом в примере.
 ## Пример 1
-**Ввод:** 
+**Ввод:**
+```
 7
 Zoya 17 let
 Kirill 5 let 
@@ -43,12 +44,15 @@ Vasiliy 15 let
 Tutankhamun 3360 let
 Innokentiy 21 let
 Dozdraperma 70 let
-**Вывод:** 
+```
+**Вывод:**
+```
 names: total = 7 
 names: long = 2
 ages: total = 7
 ages: adult = 3
 ages: kid = 2
+```
 
 ---
 **ЖБАНОВ МАКСИМ ЕВГЕНЬЕВИЧ**

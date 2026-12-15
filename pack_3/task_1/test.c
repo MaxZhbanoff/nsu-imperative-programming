@@ -4,14 +4,14 @@
 
 #include "print_time.h"
 
-static void test_leading_zeros(void)
+static void test_leading_zeros()
 {
     char text[9];
     printTime(text, 1, 1, 1);
     assert(strcmp(text, "01:01:01") == 0);
 }
 
-static void test_boundaries(void)
+static void test_boundaries()
 {
     char text[9];
     printTime(text, 0, 0, 0);
@@ -20,7 +20,7 @@ static void test_boundaries(void)
     assert(strcmp(text, "23:59:59") == 0);
 }
 
-int main(void)
+int main()
 {
     test_leading_zeros();
     test_boundaries();

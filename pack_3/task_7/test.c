@@ -3,7 +3,7 @@
 
 #include "histogram.h"
 
-static void test_multiline_printable_characters(void)
+static void test_multiline_printable_characters()
 {
     FILE *input = tmpfile();
     assert(input != NULL);
@@ -18,7 +18,7 @@ static void test_multiline_printable_characters(void)
     fclose(input);
 }
 
-int main(void)
+int main()
 {
     test_multiline_printable_characters();
 

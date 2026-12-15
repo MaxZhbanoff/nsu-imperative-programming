@@ -3,11 +3,12 @@
 
 #include "relation.h"
 
-int main(void)
+int main()
 {
     int n, m;
-    if (scanf("%d %d", &n, &m) != 2 || n < 0 || m < 0)
+    if (scanf("%d %d", &n, &m) != 2 || n < 0 || m < 0) {
         return 1;
+    }
 
     int *images = calloc((size_t)n + 1, sizeof(*images));
     int *preimages = calloc((size_t)n + 1, sizeof(*preimages));
@@ -37,14 +38,18 @@ int main(void)
     if (is_function) {
         RelationProperties properties = classify_relation(images, preimages, n);
         printf("1");
-        if (properties.everywhere)
+        if (properties.everywhere) {
             printf(" 2");
-        if (properties.injective)
+        }
+        if (properties.injective) {
             printf(" 3");
-        if (properties.surjective)
+        }
+        if (properties.surjective) {
             printf(" 4");
-        if (properties.injective && properties.surjective)
+        }
+        if (properties.injective && properties.surjective) {
             printf(" 5");
+        }
         putchar('\n');
     } else {
         puts("0");

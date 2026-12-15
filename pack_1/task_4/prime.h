@@ -1,6 +1,3 @@
-#ifndef PRIME_H
-#define PRIME_H
+#pragma once
 
 int is_prime(int n);
-
-#endif

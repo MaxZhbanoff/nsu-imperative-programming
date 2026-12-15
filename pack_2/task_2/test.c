@@ -3,7 +3,7 @@
 
 #include "step_sum.h"
 
-static void test_different_steps(void)
+static void test_different_steps()
 {
     const int values[] = {4, 3, 5, 1, 2, 9};
     assert(sum_with_step(values, 6, 1) == 24);
@@ -12,7 +12,7 @@ static void test_different_steps(void)
     assert(sum_with_step(values, 6, 6) == 9);
 }
 
-int main(void)
+int main()
 {
     test_different_steps();
 

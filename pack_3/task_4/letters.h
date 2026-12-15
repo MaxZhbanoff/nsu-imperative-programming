@@ -1,6 +1,3 @@
-#ifndef LETTERS_H
-#define LETTERS_H
+#pragma once
 
 int calcLetters(char *iStr, int *oLowerCnt, int *oUpperCnt, int *oDigitsCnt);
-
-#endif

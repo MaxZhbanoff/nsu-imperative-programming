@@ -4,7 +4,7 @@
 
 #include "reverse.h"
 
-static void test_even_and_odd_lengths(void)
+static void test_even_and_odd_lengths()
 {
     char even[] = "cool";
     char odd[] = "Hello";
@@ -14,7 +14,7 @@ static void test_even_and_odd_lengths(void)
     assert(strcmp(odd, "olleH") == 0);
 }
 
-static void test_short_strings(void)
+static void test_short_strings()
 {
     char empty[] = "";
     char single[] = "C";
@@ -24,7 +24,7 @@ static void test_short_strings(void)
     assert(strcmp(single, "C") == 0);
 }
 
-int main(void)
+int main()
 {
     test_even_and_odd_lengths();
     test_short_strings();

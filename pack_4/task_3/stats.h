@@ -1,5 +1,4 @@
-#ifndef STATS_H
-#define STATS_H
+#pragma once
 
 typedef struct Label_s {
     char name[16];
@@ -18,5 +17,3 @@ typedef struct AgeStats_s {
 } AgeStats;
 
 void calcStats(const Label *arr, int cnt, NameStats *oNames, AgeStats *oAges);
-
-#endif

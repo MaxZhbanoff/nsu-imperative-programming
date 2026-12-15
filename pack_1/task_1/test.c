@@ -3,18 +3,18 @@
 
 #include "sum.h"
 
-static void test_sample(void)
+static void test_sample()
 {
     assert(sum_to(5) == 15);
 }
 
-static void test_limits(void)
+static void test_limits()
 {
     assert(sum_to(1) == 1);
     assert(sum_to(100) == 5050);
 }
 
-int main(void)
+int main()
 {
     test_sample();
     test_limits();

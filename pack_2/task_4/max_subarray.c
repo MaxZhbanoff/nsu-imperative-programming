@@ -7,8 +7,9 @@ Subarray max_subarray(const int values[], int count)
         long long sum = 0;
         for (int right = left; right < count; right++) {
             sum += values[right];
-            if (sum > best.sum)
+            if (sum > best.sum) {
                 best = (Subarray){left, right, sum};
+            }
         }
     }
     return best;

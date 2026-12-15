@@ -2,15 +2,17 @@
 
 #include "extrema.h"
 
-int main(void)
+int main()
 {
     int n, values[20];
-    if (scanf("%d", &n) != 1 || n < 1 || n > 20)
+    if (scanf("%d", &n) != 1 || n < 1 || n > 20) {
         return 1;
+    }
 
     for (int i = 0; i < n; i++) {
-        if (scanf("%d", &values[i]) != 1)
+        if (scanf("%d", &values[i]) != 1) {
             return 1;
+        }
     }
 
     Extrema result = find_extrema(values, n);

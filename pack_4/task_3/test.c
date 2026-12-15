@@ -3,7 +3,7 @@
 
 #include "stats.h"
 
-static void test_age_and_name_boundaries(void)
+static void test_age_and_name_boundaries()
 {
     const Label people[] = {
         {"TenLetters", 13}, {"ElevenChars", 14}, {"Adult", 18}, {"Young", 17}
@@ -15,7 +15,7 @@ static void test_age_and_name_boundaries(void)
     assert(ages.cntTotal == 4 && ages.cntAdults == 1 && ages.cntKids == 1);
 }
 
-static void test_empty_list(void)
+static void test_empty_list()
 {
     NameStats names;
     AgeStats ages;
@@ -24,7 +24,7 @@ static void test_empty_list(void)
     assert(ages.cntTotal == 0 && ages.cntAdults == 0 && ages.cntKids == 0);
 }
 
-int main(void)
+int main()
 {
     test_age_and_name_boundaries();
     test_empty_list();

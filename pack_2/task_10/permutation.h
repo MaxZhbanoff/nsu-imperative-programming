@@ -1,6 +1,3 @@
-#ifndef PERMUTATION_H
-#define PERMUTATION_H
+#pragma once
 
 void next_permutation(char letters[], int count);
-
-#endif

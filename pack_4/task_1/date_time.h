@@ -1,5 +1,4 @@
-#ifndef DATE_TIME_H
-#define DATE_TIME_H
+#pragma once
 
 typedef struct DateTime_s {
     int year, month, day;
@@ -7,5 +6,3 @@ typedef struct DateTime_s {
 } DateTime;
 
 DateTime min(const DateTime *arr, int cnt);
-
-#endif

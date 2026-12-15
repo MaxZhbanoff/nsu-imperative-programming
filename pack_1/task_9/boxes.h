@@ -1,6 +1,3 @@
-#ifndef BOXES_H
-#define BOXES_H
+#pragma once
 
 long long count_boxes(int volume);
-
-#endif

@@ -3,7 +3,7 @@
 
 #include "words.h"
 
-static void test_first_and_final_word(void)
+static void test_first_and_final_word()
 {
     int start, end;
     assert(extract("..ko,Privet", &start, &end, ".,;:"));
@@ -12,13 +12,13 @@ static void test_first_and_final_word(void)
     assert(start == 1 && end == 7);
 }
 
-static void test_only_delimiters(void)
+static void test_only_delimiters()
 {
     int start, end;
     assert(!extract(".,;:", &start, &end, ".,;:"));
 }
 
-int main(void)
+int main()
 {
     test_first_and_final_word();
     test_only_delimiters();

@@ -3,7 +3,7 @@
 
 #include "relation.h"
 
-static void test_bijection(void)
+static void test_bijection()
 {
     const int images[] = {0, 2, 1};
     const int preimages[] = {0, 1, 1};
@@ -11,7 +11,7 @@ static void test_bijection(void)
     assert(result.everywhere && result.injective && result.surjective);
 }
 
-static void test_partial_relation(void)
+static void test_partial_relation()
 {
     const int images[] = {0, 1, 1, 0};
     const int preimages[] = {0, 2, 0, 0};
@@ -19,7 +19,7 @@ static void test_partial_relation(void)
     assert(!result.everywhere && !result.injective && !result.surjective);
 }
 
-int main(void)
+int main()
 {
     test_bijection();
     test_partial_relation();

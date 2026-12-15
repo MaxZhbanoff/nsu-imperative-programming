@@ -2,11 +2,12 @@
 
 #include "boxes.h"
 
-int main(void)
+int main()
 {
     int volume;
-    if (scanf("%d", &volume) != 1)
+    if (scanf("%d", &volume) != 1) {
         return 1;
+    }
 
     printf("%lld\n", count_boxes(volume));
     return 0;

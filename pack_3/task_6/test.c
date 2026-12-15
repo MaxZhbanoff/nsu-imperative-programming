@@ -3,7 +3,7 @@
 
 #include "read_time.h"
 
-static void test_valid_times(void)
+static void test_valid_times()
 {
     char full[] = "23:59:59";
     char short_time[] = "7:9";
@@ -14,7 +14,7 @@ static void test_valid_times(void)
     assert(h == 7 && m == 9 && s == 0);
 }
 
-static void test_optional_outputs(void)
+static void test_optional_outputs()
 {
     char time[] = "15:01:13";
     int h, m;
@@ -24,7 +24,7 @@ static void test_optional_outputs(void)
     assert(h == 15);
 }
 
-static void test_invalid_times(void)
+static void test_invalid_times()
 {
     char bad_seconds[] = "7:1:60";
     char bad_format[] = "1|3|:|5";
@@ -35,7 +35,7 @@ static void test_invalid_times(void)
     assert(h == -1);
 }
 
-int main(void)
+int main()
 {
     test_valid_times();
     test_optional_outputs();

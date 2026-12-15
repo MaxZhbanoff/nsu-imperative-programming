@@ -78,13 +78,15 @@ LongNum multiLongLongNum(const LongNum *const x, const LongNum *const y)
 {
     LongNum res = makeLongNum(0);
     if ((x->len == 1 && x->arr[0] == 0) ||
-        (y->len == 1 && y->arr[0] == 0))
+        (y->len == 1 && y->arr[0] == 0)) {
         return res;
+    }
 
     for (int j = 0; j < y->len; j++)
     {
-        if (y->arr[j] == 0)
+        if (y->arr[j] == 0) {
             continue;
+        }
         LongNum part = multiLongIntNum(x, y->arr[j]);
         for (int k = part.len - 1; k >= 0; k--)
             part.arr[k + j] = part.arr[k];

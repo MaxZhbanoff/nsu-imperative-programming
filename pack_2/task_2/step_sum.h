@@ -1,6 +1,3 @@
-#ifndef STEP_SUM_H
-#define STEP_SUM_H
+#pragma once
 
 long long sum_with_step(const int values[], int count, int step);
-
-#endif

@@ -3,7 +3,7 @@
 
 #include "letters.h"
 
-int main(void)
+int main()
 {
     char line[103];
     for (size_t number = 1; fgets(line, sizeof(line), stdin) != NULL; number++) {

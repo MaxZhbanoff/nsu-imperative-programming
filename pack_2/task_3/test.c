@@ -4,7 +4,7 @@
 
 #include "histogram.h"
 
-static void test_ordered_counts(void)
+static void test_ordered_counts()
 {
     int values[] = {5, 0, -1, 5, 0};
     FILE *out = tmpfile();
@@ -20,7 +20,7 @@ static void test_ordered_counts(void)
     fclose(out);
 }
 
-int main(void)
+int main()
 {
     test_ordered_counts();
 

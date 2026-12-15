@@ -3,19 +3,19 @@
 
 #include "even_sum.h"
 
-static void test_mixed_values(void)
+static void test_mixed_values()
 {
     const int values[] = {2, 3, -4, -5, 8};
     assert(sum_even(values, 5) == 6);
 }
 
-static void test_no_even_values(void)
+static void test_no_even_values()
 {
     const int values[] = {1, -3, 5};
     assert(sum_even(values, 3) == 0);
 }
 
-int main(void)
+int main()
 {
     test_mixed_values();
     test_no_even_values();

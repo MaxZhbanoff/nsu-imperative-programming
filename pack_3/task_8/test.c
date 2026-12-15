@@ -3,7 +3,7 @@
 
 #include "primes.h"
 
-static void test_primes_and_composites(void)
+static void test_primes_and_composites()
 {
     unsigned char composite[11] = {0};
     mark_composites(10, composite);
@@ -11,14 +11,14 @@ static void test_primes_and_composites(void)
     assert(composite[4] && composite[6] && composite[8] && composite[9] && composite[10]);
 }
 
-static void test_maximum_limit(void)
+static void test_maximum_limit()
 {
     unsigned char composite[5001] = {0};
     mark_composites(5000, composite);
     assert(!composite[4999] && composite[5000]);
 }
 
-int main(void)
+int main()
 {
     test_primes_and_composites();
     test_maximum_limit();

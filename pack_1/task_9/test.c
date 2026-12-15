@@ -3,18 +3,18 @@
 
 #include "boxes.h"
 
-static void test_small_volumes(void)
+static void test_small_volumes()
 {
     assert(count_boxes(1) == 1);
     assert(count_boxes(10) == 16);
 }
 
-static void test_maximum_volume(void)
+static void test_maximum_volume()
 {
     assert(count_boxes(1000000000) == 39218340164LL);
 }
 
-int main(void)
+int main()
 {
     test_small_volumes();
     test_maximum_volume();

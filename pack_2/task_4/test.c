@@ -3,14 +3,14 @@
 
 #include "max_subarray.h"
 
-static void test_positive_run(void)
+static void test_positive_run()
 {
     const int values[] = {-4, 2, -1, 4, -8};
     Subarray best = max_subarray(values, 5);
     assert(best.left == 1 && best.right == 3 && best.sum == 5);
 }
 
-static void test_ties_and_negatives(void)
+static void test_ties_and_negatives()
 {
     const int negative[] = {-2, -1, -1};
     Subarray best = max_subarray(negative, 3);
@@ -21,7 +21,7 @@ static void test_ties_and_negatives(void)
     assert(best.left == 0 && best.right == 0 && best.sum == 0);
 }
 
-int main(void)
+int main()
 {
     test_positive_run();
     test_ties_and_negatives();

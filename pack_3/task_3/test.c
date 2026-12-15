@@ -4,7 +4,7 @@
 
 #include "concat.h"
 
-static void test_append(void)
+static void test_append()
 {
     char text[16] = "C";
     char suffix[] = "is";
@@ -15,7 +15,7 @@ static void test_append(void)
     assert(strcmp(text, "Ciscool") == 0);
 }
 
-static void test_empty_suffix(void)
+static void test_empty_suffix()
 {
     char text[] = "a";
     char empty[] = "";
@@ -23,7 +23,7 @@ static void test_empty_suffix(void)
     assert(strcmp(text, "a") == 0);
 }
 
-int main(void)
+int main()
 {
     test_append();
     test_empty_suffix();

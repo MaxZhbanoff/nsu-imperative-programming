@@ -3,21 +3,21 @@
 
 #include "prime.h"
 
-static void test_primes(void)
+static void test_primes()
 {
     assert(is_prime(2));
     assert(is_prime(13));
     assert(is_prime(9973));
 }
 
-static void test_non_primes(void)
+static void test_non_primes()
 {
     assert(!is_prime(1));
     assert(!is_prime(4));
     assert(!is_prime(49));
 }
 
-int main(void)
+int main()
 {
     test_primes();
     test_non_primes();

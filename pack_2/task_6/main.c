@@ -5,12 +5,14 @@
 
 static int *read_array(int *count)
 {
-    if (scanf("%d", count) != 1 || *count <= 0)
+    if (scanf("%d", count) != 1 || *count <= 0) {
         return NULL;
+    }
 
     int *values = calloc(*count, sizeof(*values));
-    if (values == NULL)
+    if (values == NULL) {
         return NULL;
+    }
 
     for (int i = 0; i < *count; i++) {
         if (scanf("%d", &values[i]) != 1) {
@@ -21,7 +23,7 @@ static int *read_array(int *count)
     return values;
 }
 
-int main(void)
+int main()
 {
     int n, k;
     int *a = read_array(&n);
@@ -36,8 +38,9 @@ int main(void)
     printf("%d\n", count);
     for (int i = 0; i < count; i++)
         printf("%d ", a[i]);
-    if (count > 0)
+    if (count > 0) {
         putchar('\n');
+    }
 
     free(a);
     free(b);

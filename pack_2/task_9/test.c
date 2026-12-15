@@ -24,7 +24,7 @@ static void assert_conversion(int from, int to, const char *number, const char *
     fclose(output);
 }
 
-static void test_common_bases(void)
+static void test_common_bases()
 {
     assert_conversion(10, 2, "12", "1100");
     assert_conversion(10, 16, "255", "ff");
@@ -32,7 +32,7 @@ static void test_common_bases(void)
     assert_conversion(2, 16, "101010", "2a");
 }
 
-static void test_other_bases_and_zero(void)
+static void test_other_bases_and_zero()
 {
     assert_conversion(62, 10, "Z", "61");
     assert_conversion(10, 8, "0", "0");
@@ -41,7 +41,7 @@ static void test_other_bases_and_zero(void)
     assert_conversion(50, 7, "G", "60");
 }
 
-int main(void)
+int main()
 {
     test_common_bases();
     test_other_bases_and_zero();

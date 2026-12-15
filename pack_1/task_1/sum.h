@@ -1,6 +1,3 @@
-#ifndef SUM_H
-#define SUM_H
+#pragma once
 
 int sum_to(int n);
-
-#endif

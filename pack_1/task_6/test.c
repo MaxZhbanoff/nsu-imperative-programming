@@ -3,21 +3,21 @@
 
 #include "extrema.h"
 
-static void test_distinct_extrema(void)
+static void test_distinct_extrema()
 {
     const int values[] = {1, 7, -3, 4, 9};
     Extrema result = find_extrema(values, 5);
     assert(result.min_index == 2 && result.max_index == 4);
 }
 
-static void test_first_occurrence(void)
+static void test_first_occurrence()
 {
     const int values[] = {5, 5, 5};
     Extrema result = find_extrema(values, 3);
     assert(result.min_index == 0 && result.max_index == 0);
 }
 
-int main(void)
+int main()
 {
     test_distinct_extrema();
     test_first_occurrence();

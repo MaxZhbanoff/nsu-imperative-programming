@@ -1,6 +1,3 @@
-#ifndef SURFACE_H
-#define SURFACE_H
+#pragma once
 
 int surface_area(int x, int y, int z);
-
-#endif

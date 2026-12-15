@@ -3,7 +3,7 @@
 
 #include "sort.h"
 
-static void test_duplicates_and_negatives(void)
+static void test_duplicates_and_negatives()
 {
     int values[] = {3, 1, -4, 3, 0};
     const int expected[] = {-4, 0, 1, 3, 3};
@@ -12,7 +12,7 @@ static void test_duplicates_and_negatives(void)
         assert(values[i] == expected[i]);
 }
 
-int main(void)
+int main()
 {
     test_duplicates_and_negatives();
 

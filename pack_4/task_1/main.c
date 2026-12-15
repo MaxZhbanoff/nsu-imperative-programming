@@ -3,7 +3,7 @@
 
 #include "date_time.h"
 
-int main(void) {
+int main() {
     int n;
     if (scanf("%d", &n) != 1) {
         return 1;

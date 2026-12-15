@@ -11,7 +11,8 @@ int calcLetters(char *iStr, int *oLowerCnt, int *oUpperCnt, int *oDigitsCnt);
 ## Формат вывода
 Для каждой строки входного файла выведите статистику ровно в том же формате, как в примере выходных данных.
 ## Пример 1
-**Ввод:** 
+**Ввод:**
+```
 /*C-style comments can contain
 multiple lines*/ /*or just one*/
 // C++-style comment lines
@@ -20,7 +21,9 @@ int main() {
    //return 1;
    return 0; //this will be run 
 }
-**Вывод:** 
+```
+**Вывод:**
+```
 Line 1 has 30 chars: 24 are letters (23 lower, 1 upper), 0 are digits.
 Line 2 has 32 chars: 22 are letters (22 lower, 0 upper), 0 are digits.
 Line 3 has 26 chars: 18 are letters (17 lower, 1 upper), 0 are digits.
@@ -29,6 +32,7 @@ Line 5 has 31 chars: 21 are letters (20 lower, 1 upper), 0 are digits.
 Line 6 has 13 chars: 6 are letters (6 lower, 0 upper), 1 are digits.
 Line 7 has 30 chars: 19 are letters (19 lower, 0 upper), 1 are digits.
 Line 8 has 1 chars: 0 are letters (0 lower, 0 upper), 0 are digits.
+```
 
 ---
 **ЖБАНОВ МАКСИМ ЕВГЕНЬЕВИЧ**

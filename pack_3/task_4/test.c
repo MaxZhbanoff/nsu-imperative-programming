@@ -3,7 +3,7 @@
 
 #include "letters.h"
 
-static void test_mixed_characters(void)
+static void test_mixed_characters()
 {
     char text[] = "One 2!";
     int lower, upper, digits;
@@ -11,7 +11,7 @@ static void test_mixed_characters(void)
     assert(length == 6 && lower == 2 && upper == 1 && digits == 1);
 }
 
-static void test_empty_input(void)
+static void test_empty_input()
 {
     char text[] = "";
     int lower = 1, upper = 1, digits = 1;
@@ -19,7 +19,7 @@ static void test_empty_input(void)
     assert(lower == 0 && upper == 0 && digits == 0);
 }
 
-int main(void)
+int main()
 {
     test_mixed_characters();
     test_empty_input();

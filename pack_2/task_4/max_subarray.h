@@ -1,5 +1,4 @@
-#ifndef MAX_SUBARRAY_H
-#define MAX_SUBARRAY_H
+#pragma once
 
 typedef struct {
     int left, right;
@@ -7,5 +6,3 @@ typedef struct {
 } Subarray;
 
 Subarray max_subarray(const int values[], int count);
-
-#endif

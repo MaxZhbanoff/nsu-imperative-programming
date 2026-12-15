@@ -3,7 +3,7 @@
 
 #include "smaller_elements.h"
 
-static void test_mixed_values(void)
+static void test_mixed_values()
 {
     const int values[] = {4, 3, 5, 1, 2};
     assert(count_smaller_after(values, 5, 0) == 3);
@@ -11,13 +11,13 @@ static void test_mixed_values(void)
     assert(count_smaller_after(values, 5, 4) == 0);
 }
 
-static void test_equal_values(void)
+static void test_equal_values()
 {
     const int values[] = {3, 3, 3};
     assert(count_smaller_after(values, 3, 0) == 0);
 }
 
-int main(void)
+int main()
 {
     test_mixed_values();
     test_equal_values();

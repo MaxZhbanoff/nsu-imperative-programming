@@ -3,7 +3,7 @@
 
 #include "date_time.h"
 
-static void test_earliest_date(void)
+static void test_earliest_date()
 {
     const DateTime dates[] = {
         {2018, 8, 12, 23, 44, 13}, {2019, 1, 1, 0, 0, 0},
@@ -14,13 +14,13 @@ static void test_earliest_date(void)
     assert(result.hours == 13 && result.minutes == 1 && result.seconds == 7);
 }
 
-static void test_single_date(void)
+static void test_single_date()
 {
     const DateTime date = {2020, 1, 31, 0, 0, 0};
     assert(min(&date, 1).day == 31);
 }
 
-int main(void)
+int main()
 {
     test_earliest_date();
     test_single_date();
