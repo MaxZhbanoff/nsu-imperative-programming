@@ -1,6 +1,6 @@
-#include "postfix.h"
-
 #include <stdlib.h>
+
+#include "postfix.h"
 
 int apply_word(long long stack[], int size, const char *word)
 {

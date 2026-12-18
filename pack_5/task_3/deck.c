@@ -12,22 +12,16 @@ static int previous(int index, int capacity)
     return index == 0 ? capacity - 1 : index - 1;
 }
 
-int init_decks(Deck decks[2], int n)
+void init_decks(Deck decks[2], int n)
 {
     int capacity = 2 * n + 1;
     for (int i = 0; i < 2; ++i) {
         decks[i] = (Deck){malloc(capacity * sizeof(int)), 0, n};
     }
-    if (!decks[0].cards || !decks[1].cards) {
-        free(decks[0].cards);
-        free(decks[1].cards);
-        return 0;
-    }
     for (int i = 0; i < n; ++i) {
         decks[0].cards[i] = i + 1;
         decks[1].cards[i] = -(i + 1);
     }
-    return 1;
 }
 
 void move_card(Deck decks[2], int capacity, int op)

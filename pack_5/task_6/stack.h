@@ -13,9 +13,6 @@ typedef struct {
     int size;
 } Stack;
 
-/**
- * Подготавливает пустой стек. Для pop, stack_min и stack_max нужен непустой стек.
- */
 void init_stack(Stack *stack);
 void push(Stack *stack, int value);
 int pop(Stack *stack);
